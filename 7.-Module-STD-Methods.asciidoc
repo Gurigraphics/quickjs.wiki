@@ -1,4 +1,33 @@
 ```js
+std.Error: {}, 
+std.SEEK_CUR: 1, 
+std.SEEK_END: 2, 
+std.SEEK_SET: 0, 
+std.err: {  }, 
+std.evalScript: function evalScript(), 
+std.exit: function exit(), 
+std.fdopen: function fdopen(), 
+std.gc: function gc(), 
+std.getenv: function getenv(), 
+std.getenviron: function getenviron(), 
+std.in: {  }, 
+std.loadFile: function loadFile(), 
+std.loadScript: function loadScript(), 
+std.open: function open(), 
+std.out: {  }, 
+std.parseExtJSON: function parseExtJSON(), 
+std.popen: function popen(), 
+std.printf: function printf(), 
+std.puts: function puts(), 
+std.setenv: function setenv(), 
+std.sprintf: function sprintf(), 
+std.strerror: function strerror(), 
+std.tmpfile: function tmpfile(), 
+std.unsetenv: function unsetenv(), 
+std.urlGet: function urlGet() }
+
+
+// Internal
 std.error_props
 std.file_putByte
 std.dbuf_init
@@ -23,4 +52,9 @@ std.dump_error
 std.free_handlers
 std.file_class_id
 std.file_finalizer
+
+
+
 ```
+
+
