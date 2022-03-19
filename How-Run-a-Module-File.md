@@ -1,5 +1,3 @@
-### How Run a Module File
-
 Create file: **data.js**  
 ```js
 export const hello = "Hello World";
