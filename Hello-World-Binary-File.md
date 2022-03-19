@@ -1,8 +1,3 @@
-
- -----------
-
-### Hello World Binary File
-
 Create file: **hello.js**  
 ```js
 console.log( "Hello world" )
