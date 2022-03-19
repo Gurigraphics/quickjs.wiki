@@ -1,0 +1,14 @@
+Edit file: **example.js**  
+```js
+var func = (value) => {
+
+  console.log(  scriptArgs[1] ) 
+  print( scriptArgs[2] ); 
+}
+
+func("name") 
+```
+Execute 
+```sh
+qjs -m example.js args1 arg2
+```
