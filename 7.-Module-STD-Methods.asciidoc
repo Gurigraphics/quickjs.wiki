@@ -1,9 +1,5 @@
 ```js
-std.Error: {}, 
-std.SEEK_CUR: 1, 
-std.SEEK_END: 2, 
-std.SEEK_SET: 0, 
-std.err: {  }, 
+
 std.evalScript: function evalScript(), 
 std.exit: function exit(), 
 std.fdopen: function fdopen(), 
@@ -25,6 +21,11 @@ std.strerror: function strerror(),
 std.tmpfile: function tmpfile(), 
 std.unsetenv: function unsetenv(), 
 std.urlGet: function urlGet() }
+std.Error: {}, 
+std.SEEK_CUR: 1, 
+std.SEEK_END: 2, 
+std.SEEK_SET: 0, 
+std.err: {  }, 
 
 
 // Internal
