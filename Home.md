@@ -1,5 +1,3 @@
-WIKI
-
 ### 1. How-Build-Windows
 https://github.com/Gurigraphics/quickjs/wiki/1.-How-Build-Windows
 
