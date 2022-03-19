@@ -6,6 +6,16 @@ https://github.com/Gurigraphics/quickjs/wiki/1.-How-Build-Windows
 ### 2. Hello World Binary File
 https://github.com/Gurigraphics/quickjs/wiki/2.-Hello-World-Binary-File
 
-### 3. How Run a Module File
-https://github.com/Gurigraphics/quickjs/wiki/3.-How-Run-a-Module-File
+### 3. How import and run a Javascript Module
+https://github.com/Gurigraphics/quickjs/wiki/3.-How-import-and-run-a-Javascript-Module
 
+### 4. How import and run a C Module
+https://github.com/Gurigraphics/quickjs/wiki/4.-How-import-and-run-a-C-Module
+
+### 5. How get CMD args
+https://github.com/Gurigraphics/quickjs/wiki/5.-How-get-CMD-args
+
+### 6. How Create a C Module
+https://github.com/Gurigraphics/quickjs/wiki/6.-How-Create-a-C-Module
+
+ 
