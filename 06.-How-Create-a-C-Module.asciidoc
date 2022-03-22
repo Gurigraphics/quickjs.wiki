@@ -83,6 +83,14 @@ Generate file: **my_module.exe**
 gcc -D_GNU_SOURCE -I./ -o my_module my_module_js.c -static -s -L./ -lquickjs -lm -ldl -lpthread
 ```
 
+### Errors
+
+if error: no found quickjs or no found js_init_module_my_module, Make clean and repeat
+```sh
+Make clean
+```
+
+
 ### References
 
 | Writing native modules in C for QuickJS engine | https://calbertts.medium.com/writing-native-modules-in-c-for-quickjs-engine-49043587f2e2 |
