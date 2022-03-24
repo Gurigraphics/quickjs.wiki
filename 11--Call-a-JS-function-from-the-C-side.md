@@ -55,11 +55,11 @@ quickjs/lib
 
 
 ### Compile
-Create jseval.o
+Create simple.o
 ```sh
 gcc -c -Os -Wall -I./quickjs/include simple.c
 ```
-Create jseval.exe
+Create simple.exe
 ```sh
 gcc -Wl,-s -L./quickjs/lib simple.o -l quickjs -l m -o simple 
 ```
